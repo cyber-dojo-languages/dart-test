@@ -1,4 +1,4 @@
-FROM ghcr.io/cyber-dojo-languages/dart:e83de14@sha256:63ad9d513cf94be97af7e1ad5418f6e584019f10ab3328404d009f63028e2f9f
+FROM ghcr.io/cyber-dojo-languages/dart:e83de14@sha256:478ed0577f7f4965fe00e15a18c5b06c0c89e4b754c9b1b5c5690554bb209f12
 LABEL maintainer=jon@jaggersoft.com
 
 # A kata has no network, so package:test and everything it depends on is
